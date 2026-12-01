@@ -33,7 +33,6 @@ class PlaygroundActivity : AppCompatActivity() {
                     R.id.popup_message -> {
                         txtPopup.text = "Envoi de message a mehdi"
                     }
-
                     R.id.popup_ticket -> {
                         txtPopup.text = "Impression de ticket a mehdi"
                     }
@@ -86,7 +85,7 @@ class PlaygroundActivity : AppCompatActivity() {
 class HeurePickerFragment: TimePickerDialog.OnTimeSetListener, DialogFragment()
 {
     override fun onTimeSet(view: TimePicker?, hourOfDay: Int, min: Int) {
-        val activite = requireActivity
+        //val activite = requireActivity
     }
 }
 // Votre code ici
