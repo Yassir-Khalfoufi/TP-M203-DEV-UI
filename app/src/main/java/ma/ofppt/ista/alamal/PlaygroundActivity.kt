@@ -17,12 +17,9 @@ class PlaygroundActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_playground)
-        val edtNomQuel = findViewById<EditText>(R.id.edtNomQuel)
-        val edtMailQuel = findViewById<EditText>(R.id.edtMailQuel)
-        val edtTelQuel = findViewById<EditText>(R.id.edtTelQuel)
         val btnQuel = findViewById<Button>(R.id.btnQuel)
         val txtQuel = findViewById<TextView>(R.id.txtQuel)
-
+        //Trigger
         btnQuel.setOnClickListener {
             val a = currentFocus
             if (a is EditText)
@@ -32,17 +29,3 @@ class PlaygroundActivity : AppCompatActivity() {
         }
     }
 }
-/*
-class ecouteurFocus(val txtView : TextView) : View.OnFocusChangeListener
-{
-    override fun onFocusChange(v: View?, hasFocus: Boolean) {
-        if (hasFocus) {
-            v?.setBackgroundColor(Color.parseColor("#FFF1B1"))
-            val champSelected = v as EditText
-            txtView.text = v.hint
-        }
-        else
-            v?.setBackgroundColor(Color.TRANSPARENT)
-    }
-}
-*/
