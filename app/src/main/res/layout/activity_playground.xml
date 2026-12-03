@@ -7,6 +7,35 @@
     android:orientation="vertical"
     android:padding="24dp">
     <!-- Étape 8 — quelle vue a le focus ? -->
+    <!--    <TextView-->
+    <!--        android:layout_width="wrap_content"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:text="Client déjà connu"-->
+    <!--        android:textSize="24sp"-->
+    <!--        android:textStyle="bold" />-->
+    <!--    <EditText-->
+    <!--        android:id="@+id/edtNomConnu"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:hint="Nom complet"-->
+    <!--        android:inputType="textPersonName"-->
+    <!--        android:text="Hayat Alaoui"-->
+    <!--        android:textSize="22sp" />-->
+    <!--    <EditText-->
+    <!--        android:id="@+id/edtTelConnu"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:hint="Nouveau téléphone"-->
+    <!--        android:inputType="phone"-->
+    <!--        android:textSize="22sp" />-->
+    <!--    <TextView-->
+    <!--        android:id="@+id/txtInfo"-->
+    <!--        android:layout_width="wrap_content"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:focusable="false"-->
+    <!--        android:text="Seul le téléphone a changé"-->
+    <!--        android:textSize="22sp" />-->
+    <!-- Étape 11 — getCurrentFocus() : quel champ a le focus ? -->
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -15,7 +44,7 @@
         android:textStyle="bold" />
 
     <EditText
-        android:id="@+id/edtNomFocus"
+        android:id="@+id/edtNomQuel"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Nom complet"
@@ -23,17 +52,31 @@
         android:textSize="22sp" />
 
     <EditText
-        android:id="@+id/edtTelFocus"
+        android:id="@+id/edtMailQuel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="E-mail"
+        android:inputType="textEmailAddress"
+        android:textSize="22sp" />
+
+    <EditText
+        android:id="@+id/edtTelQuel"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Téléphone"
         android:inputType="phone"
         android:textSize="22sp" />
 
+    <Button
+        android:id="@+id/btnQuel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Quel champ a le focus ?"
+        android:textSize="20sp" />
+
     <TextView
-        android:id="@+id/txtFocus"
+        android:id="@+id/txtQuel"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Touchez un champ"
         android:textSize="22sp" />
 </LinearLayout>
