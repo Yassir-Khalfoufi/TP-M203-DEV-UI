@@ -1,5 +1,6 @@
 package ma.ofppt.ista.alamal
 
+import android.graphics.Color
 import android.os.Bundle
 import android.text.InputType
 import android.view.View
@@ -30,23 +31,21 @@ class PlaygroundActivity : AppCompatActivity() {
         val edtNom = findViewById<EditText>(R.id.edtNomFocus)
         val edtTele = findViewById<EditText>(R.id.edtTelFocus)
         val txtView = findViewById<TextView>(R.id.txtFocus)
-        edtNom.onFocusChangeListener = View.OnFocusChangeListener{v, hasFocus ->
-            if (hasFocus){
-                txtView.text = "Vous avez cliquer sur le champ de prenom"
-                edtNom.setBackgroundColor(6)
-            }
+        val tmp = ecouteurFocus(edtNom)
 
-            }
+        edtNom.onFocusChangeListener = tmp
+        edtTele.onFocusChangeListener = tmp
     }
 }
-class a : View.OnFocusChangeListener
+class ecouteurFocus(val txtView : TextView) : View.OnFocusChangeListener
 {
     override fun onFocusChange(v: View?, hasFocus: Boolean) {
         if (hasFocus) {
-
-        }//la couleur jaune
-        else{
-            //transparent
+            v?.setBackgroundColor(Color.parseColor("#FFF1B1"))
+            val champSelected = v as EditText
+            txtView.text = v.hint
         }
+        else
+            v?.setBackgroundColor(Color.TRANSPARENT)
     }
 }
