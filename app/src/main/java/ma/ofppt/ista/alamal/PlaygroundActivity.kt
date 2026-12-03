@@ -17,15 +17,6 @@ class PlaygroundActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_playground)
-        val btnQuel = findViewById<Button>(R.id.btnQuel)
-        val txtQuel = findViewById<TextView>(R.id.txtQuel)
-        //Trigger
-        btnQuel.setOnClickListener {
-            val a = currentFocus
-            if (a is EditText)
-                txtQuel.text = "Focused element is ${a.hint}"
-            else
-                txtQuel.text = "no element selected"
-        }
+
     }
 }

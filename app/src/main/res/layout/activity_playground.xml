@@ -39,43 +39,35 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Fiche client"
+        android:text="Inscription rapide"
         android:textSize="24sp"
         android:textStyle="bold" />
-
     <EditText
-        android:id="@+id/edtNomQuel"
+        android:id="@+id/edtNomRapide"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Nom complet"
+        android:imeOptions="actionNext"
         android:inputType="textPersonName"
+        android:nextFocusDown="@id/edtTelRapide"
+        android:nextFocusForward="@id/edtTelRapide"
         android:textSize="22sp" />
-
     <EditText
-        android:id="@+id/edtMailQuel"
+        android:id="@+id/edtMailRapide"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="E-mail"
+        android:hint="E-mail (facultatif)"
         android:inputType="textEmailAddress"
         android:textSize="22sp" />
-
     <EditText
-        android:id="@+id/edtTelQuel"
+        android:id="@+id/edtTelRapide"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Téléphone"
         android:inputType="phone"
         android:textSize="22sp" />
-
-    <Button
-        android:id="@+id/btnQuel"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Quel champ a le focus ?"
-        android:textSize="20sp" />
-
     <TextView
-        android:id="@+id/txtQuel"
+        android:id="@+id/txtOrdre"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:textSize="22sp" />

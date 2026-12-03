@@ -30,10 +30,7 @@
             android:name=".PlaygroundActivity"
             android:exported="true"
             android:label="@string/label_cours">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
+
         </activity>
 
         <!-- MODE TP : menu des travaux pratiques -->
@@ -42,6 +39,10 @@
             android:exported="true"
             android:label="@string/label_tp">
             <!-- (le bloc intent-filter MAIN / LAUNCHER se colle ici) -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
         </activity>
 
 
